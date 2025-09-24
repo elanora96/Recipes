@@ -2,7 +2,7 @@
 
 ### Servings: 28 cookies
 
-### Author [J. Kenji López-Alt](https://www.seriouseats.com/the-food-lab-best-chocolate-chip-cookie-recipe)
+### Author: [J. Kenji López-Alt](https://www.seriouseats.com/the-food-lab-best-chocolate-chip-cookie-recipe)
 
 ## Ingredients
 
